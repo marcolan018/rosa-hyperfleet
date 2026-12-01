@@ -56,6 +56,7 @@ spec:
         syncOptions:
         - ServerSideApply=true
         - CreateNamespace=true
+        - SkipDryRunOnMissingResource=true
       sources:
       - helm:
           ignoreMissingValueFiles: true

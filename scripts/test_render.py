@@ -2068,6 +2068,7 @@ class TestMainIntegration:
             assert spec["syncPolicy"]["retry"]["limit"] == -1
             assert spec["syncPolicy"]["retry"]["refresh"] is True
             assert "CreateNamespace=true" in spec["syncPolicy"]["syncOptions"]
+            assert "SkipDryRunOnMissingResource=true" in spec["syncPolicy"]["syncOptions"]
             assert "RespectIgnoreDifferences=true" not in spec["syncPolicy"]["syncOptions"]
             assert "ignoreDifferences" not in spec
             # RC must have no templatePatch. MC carries one for ecr-creds-sync
