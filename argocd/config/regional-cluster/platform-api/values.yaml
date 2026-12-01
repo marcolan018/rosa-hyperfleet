@@ -21,7 +21,7 @@ seaplane-api:
     name: platform-api
     image:
       repository: quay.io/redhat-user-workloads/rosa-tenant/rosa-seaplane-api
-      tag: "1b560a9b0c3a0f0931d5d9db78b6d5b5cefe8768@sha256:bd2e191e45c01e828b08ede8fb23ecf7ca4fae9ae92222099c41ae2e46f1f1a7"
+      tag: "on-pr-17c676b7b9e3f040f55e04b7d2601b2b694c3fdb"
       pullPolicy: Always
 
     # Application arguments
