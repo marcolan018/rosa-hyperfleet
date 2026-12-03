@@ -20,7 +20,7 @@ seaplane:
   helmValues:
     image:
       repository: quay.io/redhat-user-workloads/rosa-tenant/rosa-seaplane-operator
-      tag: "on-pr-2bc4d87d07f9b05a499a6c8f8e9bd01e618b8ced"
+      tag: "on-pr-3c4a0a1f1cf6e7c88e1b8916af2947dea0fccb8d"
       pullPolicy: Always
 
     replicaCount: 2
