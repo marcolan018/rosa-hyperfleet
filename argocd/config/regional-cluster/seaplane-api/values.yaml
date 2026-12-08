@@ -21,9 +21,9 @@ seaplane-api:
   app:
     name: platform-api
     image:
-      registry: ""
+      registry: "quay.io/redhat-user-workloads/rosa-tenant"
       repository: rosa-seaplane-api
-      tag: "on-pr-ec9f2815e47a1a98f96b00bef6df8a9f537f6c32"
+      tag: "on-pr-7a2e5952dff0fe286af0ce584b21a4364d869777"
       pullPolicy: Always
 
     # Application arguments
